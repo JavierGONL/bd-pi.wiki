@@ -33,10 +33,8 @@ Robótica educativa, Raspberry Pi Pico W, PCB nacional, impresión 3D, circuitos
 <figure> <img src="https://i.postimg.cc/wvdx0Vzz/image.png" alt="" width="500" height="auto"/></br>
 <figcaption><b></b></figcaption></figure>
 </div
-
-
-
-
+###
 
 ## resultados del proyecto(video)
+
 >#### video
