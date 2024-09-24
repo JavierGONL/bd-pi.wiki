@@ -15,19 +15,28 @@ El BD- π es un prototipo de juguete planteado para permitir a niños y jóvenes
 Robótica educativa, Raspberry Pi Pico W, PCB nacional, impresión 3D, circuitos integrados, materiales caseros, construcción DIY, software.
 
 <div align='center'>
-<figure> <img src="https://i.postimg.cc/fynFYNHV/BDPI-armado.jpg" alt="" width="500" height="auto"/></br>
+<figure> <img src="https://i.postimg.cc/zfH3dvRC/image.png" alt="" width="500" height="auto"/></br>
 <figcaption><b></b></figcaption></figure>
 </div>
 
 ## poster
-poster utilizado en el encuentro ingenia futuro
+> ##### poster utilizado en el encuentro ingenia futuro
 
 <div align='center'>
 <figure> <img src="https://i.postimg.cc/mZzRC7Rg/image.png" alt="" width="500" height="auto"/></br>
 <figcaption><b></b></figcaption></figure>
 </div>
 
-## 6
-> imagen del resultado final
-## 7 
-> video
+## resultado final
+> ##### prototipo media fidelidad
+<div align='center'>
+<figure> <img src="https://i.postimg.cc/wvdx0Vzz/image.png" alt="" width="500" height="auto"/></br>
+<figcaption><b></b></figcaption></figure>
+</div
+
+
+
+
+
+## resultados del proyecto(video)
+>#### video
